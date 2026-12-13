@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1196 434" width="1196" height="434" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12">
+<rect width="1196" height="434" rx="14" fill="#090b17"/>
+<rect x="28" y="28" width="132" height="84" rx="8" fill="#0d1020" stroke="#1a1f36"/>
+<text x="30" y="127" fill="#c9d4ec">background</text>
+<text x="30" y="141" fill="#66719a">#0d1020</text>
+<rect x="172" y="28" width="132" height="84" rx="8" fill="#1a1f36" stroke="#1a1f36"/>
+<text x="174" y="127" fill="#c9d4ec">lighter background</text>
+<text x="174" y="141" fill="#66719a">#1a1f36</text>
+<rect x="316" y="28" width="132" height="84" rx="8" fill="#283458" stroke="#1a1f36"/>
+<text x="318" y="127" fill="#c9d4ec">selection</text>
+<text x="318" y="141" fill="#66719a">#283458</text>
+<rect x="460" y="28" width="132" height="84" rx="8" fill="#4a5578" stroke="#1a1f36"/>
+<text x="462" y="127" fill="#c9d4ec">muted</text>
+<text x="462" y="141" fill="#66719a">#4a5578</text>
+<rect x="604" y="28" width="132" height="84" rx="8" fill="#66719a" stroke="#1a1f36"/>
+<text x="606" y="127" fill="#c9d4ec">dark foreground</text>
+<text x="606" y="141" fill="#66719a">#66719a</text>
+<rect x="748" y="28" width="132" height="84" rx="8" fill="#c9d4ec" stroke="#1a1f36"/>
+<text x="750" y="127" fill="#c9d4ec">foreground</text>
+<text x="750" y="141" fill="#66719a">#c9d4ec</text>
+<rect x="892" y="28" width="132" height="84" rx="8" fill="#eef3ff" stroke="#1a1f36"/>
+<text x="894" y="127" fill="#c9d4ec">bright foreground</text>
+<text x="894" y="141" fill="#66719a">#eef3ff</text>
+<rect x="1036" y="28" width="132" height="84" rx="8" fill="#8fbcf0" stroke="#1a1f36"/>
+<text x="1038" y="127" fill="#c9d4ec">accent</text>
+<text x="1038" y="141" fill="#66719a">#8fbcf0</text>
+<rect x="28" y="158" width="132" height="84" rx="8" fill="#e0654a" stroke="#1a1f36"/>
+<text x="30" y="257" fill="#c9d4ec">red</text>
+<text x="30" y="271" fill="#66719a">#e0654a</text>
+<rect x="172" y="158" width="132" height="84" rx="8" fill="#f0935a" stroke="#1a1f36"/>
+<text x="174" y="257" fill="#c9d4ec">orange</text>
+<text x="174" y="271" fill="#66719a">#f0935a</text>
+<rect x="316" y="158" width="132" height="84" rx="8" fill="#edbe6e" stroke="#1a1f36"/>
+<text x="318" y="257" fill="#c9d4ec">yellow</text>
+<text x="318" y="271" fill="#66719a">#edbe6e</text>
+<rect x="460" y="158" width="132" height="84" rx="8" fill="#86c7a4" stroke="#1a1f36"/>
+<text x="462" y="257" fill="#c9d4ec">green</text>
+<text x="462" y="271" fill="#66719a">#86c7a4</text>
+<rect x="604" y="158" width="132" height="84" rx="8" fill="#7fc8d8" stroke="#1a1f36"/>
+<text x="606" y="257" fill="#c9d4ec">cyan</text>
+<text x="606" y="271" fill="#66719a">#7fc8d8</text>
+<rect x="748" y="158" width="132" height="84" rx="8" fill="#6f9fe8" stroke="#1a1f36"/>
+<text x="750" y="257" fill="#c9d4ec">blue</text>
+<text x="750" y="271" fill="#66719a">#6f9fe8</text>
+<rect x="892" y="158" width="132" height="84" rx="8" fill="#b490e0" stroke="#1a1f36"/>
+<text x="894" y="257" fill="#c9d4ec">magenta</text>
+<text x="894" y="271" fill="#66719a">#b490e0</text>
+<rect x="1036" y="158" width="132" height="84" rx="8" fill="#91705f" stroke="#1a1f36"/>
+<text x="1038" y="257" fill="#c9d4ec">brown</text>
+<text x="1038" y="271" fill="#66719a">#91705f</text>
+<rect x="28" y="288" width="132" height="84" rx="8" fill="#ff8266" stroke="#1a1f36"/>
+<text x="30" y="387" fill="#c9d4ec">bright red</text>
+<text x="30" y="401" fill="#66719a">#ff8266</text>
+<rect x="316" y="288" width="132" height="84" rx="8" fill="#fde687" stroke="#1a1f36"/>
+<text x="318" y="387" fill="#c9d4ec">bright yellow</text>
+<text x="318" y="401" fill="#66719a">#fde687</text>
+<rect x="460" y="288" width="132" height="84" rx="8" fill="#a6e0b8" stroke="#1a1f36"/>
+<text x="462" y="387" fill="#c9d4ec">bright green</text>
+<text x="462" y="401" fill="#66719a">#a6e0b8</text>
+<rect x="604" y="288" width="132" height="84" rx="8" fill="#9fe0ee" stroke="#1a1f36"/>
+<text x="606" y="387" fill="#c9d4ec">bright cyan</text>
+<text x="606" y="401" fill="#66719a">#9fe0ee</text>
+<rect x="748" y="288" width="132" height="84" rx="8" fill="#9cc4f8" stroke="#1a1f36"/>
+<text x="750" y="387" fill="#c9d4ec">bright blue</text>
+<text x="750" y="401" fill="#66719a">#9cc4f8</text>
+<rect x="892" y="288" width="132" height="84" rx="8" fill="#cfaef5" stroke="#1a1f36"/>
+<text x="894" y="387" fill="#c9d4ec">bright magenta</text>
+<text x="894" y="401" fill="#66719a">#cfaef5</text>
+</svg>
